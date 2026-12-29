@@ -1,0 +1,21 @@
+CHANNEL LIST - yahan apne channel ka record rakho
+==================================================
+
+Pattern:
+Folder naam   : yt-handle   (chhote akshar, @ nahi, space nahi)
+App name      : igyt-handle
+Home page     : https://USERNAME.github.io/yt-handle/
+Privacy page  : https://USERNAME.github.io/yt-handle/privacy.html
+Authorized domain (har project me ek hi): USERNAME.github.io
+
+Example:
+Handle @FitnessDaily
+Folder        : yt-fitnessdaily
+App name      : igyt-fitnessdaily
+Home page     : https://USERNAME.github.io/yt-fitnessdaily/
+Privacy page  : https://USERNAME.github.io/yt-fitnessdaily/privacy.html
+
+Apne channel yahan likhte jao:
+1. Folder: yt-channel1   App: igyt-channel1   Handle: @channel1
+2. Folder: yt-channel2   App: igyt-channel2   Handle: @channel2
+3. Folder: yt-channel3   App: igyt-channel3   Handle: @channel3
